@@ -1,0 +1,13 @@
+{
+  "name": "fact-extractor",
+  "version": "1.0.0",
+  "description": "Extract structured facts from text into JSON",
+  "main": "fact-extractor.js",
+  "type": "module",
+  "scripts": {
+    "file": "node fact-extractor.js file",
+    "add": "node fact-extractor.js add",
+    "status": "node fact-extractor.js status"
+  },
+  "license": "MIT"
+}
